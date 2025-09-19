@@ -1,0 +1,247 @@
+body {
+  font-family: sans-serif;
+  margin: 20px;
+  background-color: #fefefe;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.config {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+#jugadores {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.juego {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 20px;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+
+.tablero {
+  display: grid;
+  grid-template-columns: repeat(5, 70px); 
+  grid-template-rows: repeat(4, 70px);    
+  gap: 10px;
+  justify-content: center;
+  align-content: center;
+  margin: 0 auto;
+}
+
+
+.casilla {
+  width: 60px;
+  height: 50px; 
+  background-color: #e0e0e0;
+  border: 2px solid #444;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 16px;
+  position: relative;
+  border-radius: 6px;
+}
+
+.ficha {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  position: absolute;
+  top: 5px;
+  left: 5px;
+  border: 2px solid white;
+}
+
+
+.panel-dado {
+  flex-grow: 1;      
+  flex-shrink: 1;
+  flex-basis: 200px; 
+  max-width: 250px;
+  background-color: #f9f9f9;
+  border: 2px solid #bbb;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  text-align: center;
+  margin-right: 100px;
+  
+}
+
+.panel-dado h2 {
+  text-align: center;
+  margin-top: 0;
+  margin-bottom: 10px;
+}
+
+
+.cara-dado {
+  font-size: 40px;
+  margin-top: 10px;
+}
+
+.panel-dado button,
+#btnTirar,
+.btn-reiniciar {
+  width: 100%;
+  padding: 10px 0;
+  font-size: 16px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+}
+
+#btnTirar {
+  background-color: #4CAF50;
+  color: white;
+}
+
+#btnTirar:disabled {
+  background-color: #a5d6a7;
+  cursor: not-allowed;
+}
+
+.btn-reiniciar {
+  background-color: #e53935;
+  color: white;
+  transition: background-color 0.3s ease;
+}
+
+.btn-reiniciar:hover {
+  background-color: #c62828;
+}
+
+#mensajes, #error {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 16px;
+}
+
+#mensajes {
+  color: green;
+}
+
+#error {
+  color: red;
+}
+
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 100;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0,0,0,0.4);
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-content {
+  background-color: #fff;
+  padding: 20px;
+  border: 2px solid #444;
+  border-radius: 8px;
+  width: 400px;
+  max-width: 90%;
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.seleccionado{
+  box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3), inset 0 0 5px rgba(0, 255, 0, 0.2);
+  color: green;
+}
+
+
+#respuestas button {
+  display: block;
+  margin: 10px 0;
+  width: 100%;
+  padding: 8px;
+  font-size: 15px;
+  border-radius: 5px;
+  border: 1px solid #aaa;
+  cursor: pointer;
+  background-color: #eee;
+}
+
+#jugadores{
+  display: flex;
+  justify-content: space-evenly;
+}
+#partidaId{
+  display: flex;
+}
+#codigoPartida{
+  color: red;
+}
+#jugadoresNombre{
+  display: flex;
+  
+}
+
+#temporizador{
+  margin-top: 20px;
+}
+
+#imagenPregunta{
+     display: block;
+  margin: 10px auto;
+  max-width: 300px;
+}
+
+#botones{
+  display: flex;
+  justify-content: space-around;
+}
+
+
+#botones button {
+  background-color: #4CAF50;     
+  color: white;                
+  font-size: 24px;             
+  border: none;
+  border-radius: 50%;          
+  width: 60px;                
+  height: 60px;                
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+  transition: transform 0.2s ease, background-color 0.3s ease;
+}
+
+#botones button:hover {
+  background-color: #45a049;
+  transform: scale(1.05);       
+}
+
+

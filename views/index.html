@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <h1>Juego de Preguntas y Respuestas</h1>
+
+  <section class="config" id ="seccionUnirse">
+    <label>Nombre:
+      <input id="nombre" type="text" />
+    </label>
+    <label>Color:
+      <input id="color" type="color" />
+    </label>
+    <button id="btnUnirse">Unirse al juego</button>
+    <input type="text" id="inputPartidaId" placeholder="ID de partida (si ya existe)">
+
+  </section>
+
+
+  <section id="jugadores">
+    <div id="partidaId">
+     <div> Id de partida:</div>
+     <div id="codigoPartida"></div>
+   </div>
+   <div id="jugadoresNombre">
+      <div>Nombre:</div>
+      <div id="nombreJugador"></div>
+   </div>
+  </section>
+
+
+
+  <section class="juego">
+  <div id="tablero" class="tablero"></div>
+
+  <div id="panelDado" class="panel-dado">
+    <h2>Dado</h2>
+     <div class="dado-y-boton">
+      <div id="caraDado" class="cara-dado">🎲</div>
+      <button id="btnTirar" disabled>Tirar dado</button>
+      
+      <div id="temporizador"></div>
+     </div>
+   </div>
+
+   </section>
+
+  <div id ="pregunta" class="modal" style="display:none;">
+      <div class="modal-content">
+        <p id="textoPregunta"></p>
+        <img id="imagenPregunta" style="max-width: 300px; display: none; margin-top: 10px;" />
+        <audio id="audioPregunta" controls style="display: none; margin-top: 10px;"></audio>
+        <div id="respuestas"></div>
+        <div id="botones">
+           <button id="confirmar" >✅</button>
+        </div>
+      </div>
+  </div>
+
+  <div id="victoria" class="modal" style="display:none;">
+    <div class="modal-content">
+      <h2 id="ganadorTexto"></h2>
+      <button id="btnReinicio">Reiniciar</button>
+    </div>
+  </div>
+
+  <div id="mensajes"></div>
+  <div id="error"></div>
+
+  <script type="module" src="/js/main.js"></script>
+
+</body>
+</html>

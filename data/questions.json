@@ -1,0 +1,222 @@
+[
+  {
+    "numero": 1,
+    "pregunta": "¿Cuál es el nombre real de este villano?",
+    "opciones": [
+      { "texto": "Luke Skywalker", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Anakin Skywalker", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Han Solo", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen":"/img/dath.jpg",
+    "audio": ""
+  },
+  {
+    "numero": 2,
+    "pregunta": "¿En qué año llegó el hombre a la Luna?",
+    "opciones": [
+      { "texto": "1969", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "1972", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "1959", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 3,
+    "pregunta": "¿Cuál es el elemento químico con símbolo 'O'?",
+    "opciones": [
+      { "texto": "Oxígeno", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Oro", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Osmio", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 4,
+    "pregunta": "¿Qué significa esta frase en inglés?",
+    "opciones": [
+      { "texto": "Me gusta la mantequilla de maní", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Me gusta correr", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Me gusta comer", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": "/audio/ttsMP3.com_VoiceText_2025-8-3_16-43-42.mp3"
+  },
+  {
+    "numero": 5,
+    "pregunta": "¿Quién pintó la Mona Lisa?",
+    "opciones": [
+      { "texto": "Leonardo da Vinci", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Pablo Picasso", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Vincent van Gogh", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 6,
+    "pregunta": "¿Cuántos balones de oro ha conseguido este futbolista?",
+    "opciones": [
+      { "texto": "8", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "9", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "7", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "/img/messi.jpg",
+    "audio": ""
+  },
+  {
+    "numero": 7,
+    "pregunta": "¿Cómo se escribe esta figura geométrica?",
+    "opciones": [
+      { "texto": "Paralelepipodo", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Paralelepipedo", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Paralelepípedo", "correcta": true, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": "/audio/ttsMP3.com_VoiceText_2025-8-3_16-38-9.mp3"
+  },
+  {
+    "numero": 8,
+    "pregunta": "¿Qué instrumento mide la temperatura?",
+    "opciones": [
+      { "texto": "Termómetro", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Barómetro", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Higrómetro", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 9,
+    "pregunta": "¿Cuál es el club que mas Copas Libertadores ha conseguido hasta la fecha?",
+    "opciones": [
+      { "texto": "Boca JRS", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Estudiantes de la Plata", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Independiente", "correcta": true, "imagen": "", "audio": "" }
+    ],
+    "imagen": "/img/libertadores.jpg",
+    "audio": ""
+  },
+  {
+    "numero": 10,
+    "pregunta": "¿Quién escribió 'Don Quijote de la Mancha'?",
+    "opciones": [
+      { "texto": "Miguel de Cervantes", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Gabriel García Márquez", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Jorge Luis Borges", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 11,
+    "pregunta": "¿Cuál es el nombre de esta planta?",
+    "opciones": [
+      { "texto": "Lavanda", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Romero", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Jazmín", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "/img/romero.jpg",
+    "audio": ""
+  },
+  {
+    "numero": 12,
+    "pregunta": "¿En qué continente está Egipto?",
+    "opciones": [
+      { "texto": "África", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Asia", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Europa", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 13,
+    "pregunta": "¿Cómo se escribe esta palabra?",
+    "opciones": [
+      { "texto": "Almoada", "correcta":false, "imagen": "", "audio": "" },
+      { "texto": "Almuada", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Almohada", "correcta": true, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": "/audio/ttsMP3.com_VoiceText_2025-8-2_18-4-24.mp3"
+  },
+  {
+    "numero": 14,
+    "pregunta": "¿Cuál es el animal terrestre más rápido?",
+    "opciones": [
+      { "texto": "Guepardo", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "León", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Antílope", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 15,
+    "pregunta": "¿Qué gas respiramos principalmente?",
+    "opciones": [
+      { "texto": "Nitrógeno", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Oxígeno", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Dióxido de carbono", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 16,
+    "pregunta": "¿Quién fue el primer presidente de Estados Unidos?",
+    "opciones": [
+      { "texto": "George Washington", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Abraham Lincoln", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Thomas Jefferson", "correcta": false, "imagen": "", "audio": "" }
+    ], 
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 17,
+    "pregunta": "¿Cuál es el idioma más hablado en el mundo?",
+    "opciones": [
+      { "texto": "Chino mandarín", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Inglés", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Español", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 18,
+    "pregunta": "¿Cuál es la fórmula matemática del área de un círculo?",
+    "opciones": [
+      { "texto": "πr²", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "2πr", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "πd", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 19,
+    "pregunta": "¿Qué órgano humano bombea la sangre?",
+    "opciones": [
+      { "texto": "Pulmones", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "Corazón", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Hígado", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  },
+  {
+    "numero": 20,
+    "pregunta": "¿Cuál es el país más grande del mundo por superficie?",
+    "opciones": [
+      { "texto": "Rusia", "correcta": true, "imagen": "", "audio": "" },
+      { "texto": "Canadá", "correcta": false, "imagen": "", "audio": "" },
+      { "texto": "China", "correcta": false, "imagen": "", "audio": "" }
+    ],
+    "imagen": "",
+    "audio": ""
+  }
+]
